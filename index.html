@@ -1,7 +1,121 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Refora, a paper reader."><title>Refora · Refora</title>
-<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem}nav a{margin-right:1rem}footer{margin-top:3rem;color:#666;font-size:14px}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#8ab4ff}}</style></head>
-<body><nav><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
-<h1>Refora</h1><p>Read and annotate the references in your Mendeley library, even offline.</p><p><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
-<footer>Refora is an independent app. It is not affiliated with, endorsed by, or sponsored by Mendeley or Elsevier.<br>© Jack Swift</footer></body></html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refora for Mendeley: read your library on iPad and iPhone</title>
+<meta name="description" content="Refora is an independent iPad and iPhone app for reading and annotating your Mendeley library, even offline.">
+<link rel="canonical" href="https://coswift.github.io/refora-legal/">
+<meta property="og:title" content="Refora for Mendeley">
+<meta property="og:description" content="Read and annotate your Mendeley library on iPad and iPhone, even offline. An independent app.">
+<meta property="og:url" content="https://coswift.github.io/refora-legal/">
+<meta property="og:image" content="https://coswift.github.io/refora-legal/pad-read.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Refora for Mendeley","operatingSystem":"iOS 26, iPadOS 26","applicationCategory":"EducationalApplication","description":"An independent iPad and iPhone app for reading and annotating your Mendeley library, even offline.","url":"https://apps.apple.com/app/id6842143143","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<meta name="theme-color" content="#8e1d21">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#fbf6ec;--card:#fff;--ink:#231c1c;--soft:#665b5b;--line:#eadfcd;--red:#b02529;--link:#b02529}
+@media(prefers-color-scheme:dark){:root{--bg:#151111;--card:#201a1a;--ink:#f6efe4;--soft:#b9adad;--line:#352c2c;--link:#f07377}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{background:radial-gradient(120% 90% at 70% 10%,#c22e33,#8e1d21 55%,#5c0f12);color:#fff;overflow:hidden}
+.hero a{color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;padding-top:22px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.brand img{width:36px;height:36px;border-radius:9px;box-shadow:0 2px 8px #0004}
+nav .links{display:flex;gap:22px;font-size:15px}
+nav .links a{text-decoration:none;opacity:.9}
+.intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center;padding-top:64px}
+.tag{display:inline-block;border:1px solid #ffffff55;border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.08;letter-spacing:-.02em;margin:20px 0}
+h1 em{font-style:normal;color:#ffca3c}
+.lead{font-size:19px;opacity:.92;max-width:32em}
+.cta{display:inline-block;margin-top:30px;background:#fff;color:#8e1d21!important;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:14px;box-shadow:0 10px 30px #0004}
+.fine{margin-top:14px;font-size:14px;opacity:.8}
+.phone{border:9px solid #151111;border-radius:44px;overflow:hidden;background:#151111;box-shadow:0 30px 60px #0006}
+.phone img{display:block;width:100%;height:auto;border-radius:35px}
+.stage{position:relative;padding:0 0 56px 48px}
+.stage .tablet{margin:0 auto;max-width:520px}
+.stage .phone{position:absolute;left:0;bottom:28px;width:27%;border-width:6px;border-radius:28px}
+.stage .phone img{border-radius:22px}
+.pair{display:flex;justify-content:center;gap:28px;margin-top:40px}
+.pair .phone{width:min(240px,45%)}
+footer.wrap{margin-top:96px}
+section{padding-top:96px}
+h2{font-size:clamp(28px,3.6vw,38px);letter-spacing:-.015em;line-height:1.15;text-align:center}
+.sub{text-align:center;color:var(--soft);max-width:34em;margin:12px auto 0}
+.row{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;margin-top:56px}
+.row h3{font-size:26px;line-height:1.25;margin-bottom:12px}
+.row p{color:var(--soft)}
+.row.flip{grid-template-columns:1.2fr .8fr}
+.row .tablet{margin:0 auto;width:100%;max-width:520px}
+.row.flip>div:first-child{order:2}
+.tablet{margin:48px auto 0;max-width:620px;border:12px solid #151111;border-radius:34px;overflow:hidden;background:#151111;box-shadow:0 30px 60px #0003}
+.tablet img{display:block;width:100%;height:auto;border-radius:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{font-size:19px;margin-bottom:12px}
+.card ul{list-style:none}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;max-width:720px;margin:12px auto 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:10px;color:var(--soft)}
+.end{text-align:center}
+.end .cta{background:var(--red);color:#fff!important}
+footer{margin-top:96px;border-top:1px solid var(--line);padding:32px 0 48px;color:var(--soft);font-size:14px;text-align:center}
+footer p+p{margin-top:8px}
+@media(max-width:780px){.stage{padding-left:24px}.intro,.row,.row.flip{grid-template-columns:1fr;gap:36px}.intro{text-align:center;padding-top:48px}.lead{margin:0 auto}.row{text-align:center}.row.flip>div:first-child{order:0}section{padding-top:72px}.hero{padding-bottom:0}}
+@media(max-width:480px){nav .links{gap:14px}nav .links a[href^="#"]{display:none}}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+<nav><span class="brand"><img src="icon.png" alt="">Refora</span><span class="links"><a href="#features">Features</a><a href="#questions">Questions</a><a href="support.html">Support</a></span></nav>
+<div class="intro">
+<div>
+<span class="tag">Independent · Not an official Mendeley app</span>
+<h1>Your Mendeley library, <em>wherever you read</em></h1>
+<p class="lead">Refora for Mendeley lets you read and annotate your papers on iPad and iPhone, even offline.</p>
+<a class="cta" href="https://apps.apple.com/app/id6842143143">View on the App Store</a>
+<p class="fine">Requires iOS or iPadOS 26 and a Mendeley account.</p>
+</div>
+<div class="stage"><div class="tablet"><img src="pad-read.jpg" alt="Reading a highlighted paper in Refora on iPad"></div><div class="phone"><img src="app-library.jpg" alt="Refora library on iPhone"></div></div>
+</div></div></header>
+
+<main class="wrap">
+<section id="features">
+<h2>Organise. Read. Annotate.</h2>
+<p class="sub">Made for the reading that happens away from your desk.</p>
+<div class="row"><div><h3>Organise your library</h3><p>Browse your collections, favorites and recent papers, with room to see it all.</p></div><div class="tablet"><img src="pad-library.jpg" loading="lazy" alt="A library and its collections on iPad"></div></div>
+<div class="row flip"><div><h3>Mark up papers and keep it all in sync</h3><p>Highlight, underline and add sticky notes. They sync back to your Mendeley library, and what you do offline syncs when you reconnect.</p></div><div class="tablet"><img src="pad-annotations.jpg" loading="lazy" alt="All highlights and notes listed on iPad"></div></div>
+<div class="row"><div><h3>Take your notes with you</h3><p>Copy or share your annotations as plain text for free. Plus adds Markdown, Obsidian and annotated PDF.</p></div><div class="tablet"><img src="pad-export.jpg" loading="lazy" alt="Exporting annotations on iPad"></div></div>
+</section>
+<section>
+<h2>On your iPhone too</h2>
+<p class="sub">The same library and annotations, for the reading you do on the move.</p>
+<div class="pair"><div class="phone"><img src="app-library.jpg" loading="lazy" alt="Library on iPhone"></div><div class="phone"><img src="app-read.jpg" loading="lazy" alt="Annotations on iPhone"></div></div>
+</section>
+<section>
+<h2>Free, with optional Plus</h2>
+<div class="grid">
+<div class="card"><h3>Free</h3><ul><li>Read your papers, even offline</li><li>Highlights, underlines and sticky notes, synced</li><li>Search your library and annotations</li><li>Add references by DOI, ISBN, arXiv ID, barcode or PDF</li></ul></div>
+<div class="card"><h3>Refora Plus</h3><ul><li>Find a free PDF, when one exists</li><li>Retraction checks</li><li>Styled exports and dark mode</li><li>On-device overviews and comparisons, with Apple Intelligence</li></ul></div>
+</div>
+<p class="sub">Plus is a monthly or yearly subscription. Prices are shown in the app.</p>
+</section>
+<section id="questions">
+<h2>Questions</h2>
+<details open><summary>Is there a Mendeley app for iPad or iPhone?</summary><p>Mendeley retired its own mobile apps in 2021. Refora is a separate app from an independent developer that works with your Mendeley library.</p></details>
+<details><summary>Can I annotate Mendeley PDFs offline?</summary><p>Yes, once a PDF has been downloaded to your device. Your highlights and notes sync when you are back online.</p></details>
+<details><summary>Is it free?</summary><p>Reading, annotating, searching and syncing are free. Refora Plus is an optional subscription for extra features.</p></details>
+<details><summary>Can I try it without signing in?</summary><p>Yes. Choose “Try a sample library” on the first screen.</p></details>
+<details><summary>What about my privacy?</summary><p>Refora has no analytics, advertising or tracking. Some features look papers up with public services. Read the <a href="privacy.html">privacy policy</a>.</p></details>
+</section>
+<section class="end">
+<h2>Take your reading with you</h2>
+<a class="cta" href="https://apps.apple.com/app/id6842143143">View on the App Store</a>
+</section>
+</main>
+<footer class="wrap"><p><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p><p>Refora is an independent app. It is not affiliated with, endorsed by, or sponsored by Mendeley or Elsevier. Screenshots show sample content.</p><p>© Jack Swift</p></footer>
+</body></html>
